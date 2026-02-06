@@ -22,8 +22,10 @@ from app.api.routes.execution import router as execution_router
 from app.api.routes.run_batch import router as run_router
 from app.services.ai.agent import init_vertex_ai, ensure_gemini_initialized
 from app.services.state.db import init_db
+from app.api.routes.dashboard import router as dashboard_router
 
 app = FastAPI(title="Task Rescue System", version="2.0.0")
+app.include_router(dashboard_router)
 
 @app.on_event("startup")
 async def _startup():
@@ -49,3 +51,4 @@ app.include_router(logs_router)
 app.include_router(batch_router)
 app.include_router(execution_router)
 app.include_router(run_router)
+app.include_router(dashboard_router)

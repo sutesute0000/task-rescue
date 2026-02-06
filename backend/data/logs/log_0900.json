@@ -1,0 +1,151 @@
+{
+  "timestamp": "2026-01-31T09:00:00+09:00",
+  "threads": [
+    {
+      "id": "T001",
+      "channel": "#dev-support",
+      "topic": "Backend",
+      "created_at": "2026-01-31T08:00:00+09:00",
+      "status": "CLOSED",
+      "last_activity": "2026-01-31T08:15:00+09:00",
+      "ball_holder": null,
+      "ball_held_since": null,
+      "messages": [
+        {
+          "id": "msg_001",
+          "timestamp": "2026-01-31T08:00:00+09:00",
+          "user": "U001",
+          "text": "APIのレスポンスが遅いんですが、原因わかりますか？ @U002",
+          "thread_id": "T001",
+          "mentions": ["U002"],
+          "reactions": []
+        },
+        {
+          "id": "msg_002",
+          "timestamp": "2026-01-31T08:15:00+09:00",
+          "user": "U002",
+          "text": "キャッシュを導入してみてください。Redisがおすすめです。",
+          "thread_id": "T001",
+          "mentions": [],
+          "reactions": ["thumbsup"]
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "channel": "#dev-support",
+      "topic": "Frontend",
+      "created_at": "2026-01-31T08:30:00+09:00",
+      "status": "OPEN",
+      "last_activity": "2026-01-31T08:35:00+09:00",
+      "ball_holder": "U003",
+      "ball_held_since": "2026-01-31T08:35:00+09:00",
+      "messages": [
+        {
+          "id": "msg_003",
+          "timestamp": "2026-01-31T08:30:00+09:00",
+          "user": "U003",
+          "text": "Reactのstate更新が反映されません @U004",
+          "thread_id": "T002",
+          "mentions": ["U004"],
+          "reactions": []
+        },
+        {
+          "id": "msg_004",
+          "timestamp": "2026-01-31T08:35:00+09:00",
+          "user": "U004",
+          "text": "useEffectの依存配列を確認してみてください",
+          "thread_id": "T002",
+          "mentions": [],
+          "reactions": []
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "U001",
+      "name": "田中太郎",
+      "display_name": "tanaka",
+      "email": "tanaka@example.com",
+      "stats_rolling": {
+        "mu": 30.0,
+        "mad": 10.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 50
+      },
+      "expertise": {},
+      "wip_count": 0
+    },
+    {
+      "id": "U002",
+      "name": "鈴木花子",
+      "display_name": "suzuki",
+      "email": "suzuki@example.com",
+      "stats_rolling": {
+        "mu": 25.0,
+        "mad": 8.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 45
+      },
+      "expertise": {"Backend": 10, "Redis": 5, "API": 8},
+      "wip_count": 1
+    },
+    {
+      "id": "U003",
+      "name": "山田三郎",
+      "display_name": "yamada",
+      "email": "yamada@example.com",
+      "stats_rolling": {
+        "mu": 45.0,
+        "mad": 15.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 30
+      },
+      "expertise": {},
+      "wip_count": 0
+    },
+    {
+      "id": "U004",
+      "name": "高橋四郎",
+      "display_name": "takahashi",
+      "email": "takahashi@example.com",
+      "stats_rolling": {
+        "mu": 20.0,
+        "mad": 5.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 60
+      },
+      "expertise": {"Frontend": 12, "React": 10, "TypeScript": 8},
+      "wip_count": 2
+    },
+    {
+      "id": "U005",
+      "name": "伊藤五郎",
+      "display_name": "ito",
+      "email": "ito@example.com",
+      "stats_rolling": {
+        "mu": 35.0,
+        "mad": 12.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 40
+      },
+      "expertise": {"GCP": 8, "BigQuery": 6},
+      "wip_count": 1
+    },
+    {
+      "id": "U006",
+      "name": "佐藤六郎",
+      "display_name": "sato",
+      "email": "sato@example.com",
+      "stats_rolling": {
+        "mu": 40.0,
+        "mad": 10.0,
+        "last_updated": "2026-01-30T18:00:00+09:00",
+        "sample_count": 35
+      },
+      "expertise": {"Python": 10, "データ処理": 7},
+      "wip_count": 0
+    }
+  ]
+}

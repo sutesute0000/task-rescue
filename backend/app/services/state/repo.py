@@ -235,6 +235,14 @@ def get_user_stats(user_id: str) -> Optional[dict]:
     conn.close()
     return dict(row) if row else None
 
+def list_user_stats() -> list[dict]:
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute("SELECT * FROM user_stats;")
+    rows = cur.fetchall()
+    conn.close()
+    return [dict(r) for r in rows]
+
 
 # ---------- alerts / wip ----------
 def add_alert(user_id: str, thread_id: str, zscore: float) -> None:

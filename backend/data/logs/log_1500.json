@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-01-31T15:00:00+09:00",
+  "threads": [
+    {
+      "id": "T001",
+      "channel": "Backend",
+      "topic": "Backend",
+      "created_at": "2026-01-31T08:00:00+09:00",
+      "messages": [
+        {
+          "id": "msg_001",
+          "timestamp": "2026-01-31T08:00:00+09:00",
+          "user": "U001",
+          "text": "APIのレスポンスが遅いんですが、原因わかりますか？",
+          "thread_id": "T001",
+          "mentions": ["U002"],
+          "reactions": []
+        },
+        {
+          "id": "msg_002",
+          "timestamp": "2026-01-31T08:15:00+09:00",
+          "user": "U002",
+          "text": "キャッシュを導入してみてください。Redisがおすすめです。",
+          "thread_id": "T001",
+          "mentions": [],
+          "reactions": ["thumbsup"]
+        },
+        {
+          "id": "msg_005",
+          "timestamp": "2026-01-31T11:30:00+09:00",
+          "user": "U001",
+          "text": "ありがとうございます！解決しました！",
+          "thread_id": "T001",
+          "mentions": [],
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "T003",
+      "channel": "Infrastructure",
+      "topic": "Infrastructure",
+      "created_at": "2026-01-31T09:00:00+09:00",
+      "messages": [
+        {
+          "id": "msg_006",
+          "timestamp": "2026-01-31T09:00:00+09:00",
+          "user": "U005",
+          "text": "Cloud Runのコールドスタートが遅くて困っています。@U006 さん、何か対策ありますか？",
+          "thread_id": "T003",
+          "mentions": ["U006"],
+          "reactions": []
+        },
+        {
+          "id": "msg_007",
+          "timestamp": "2026-01-31T09:05:00+09:00",
+          "user": "U006",
+          "text": "見てみますね！",
+          "thread_id": "T003",
+          "mentions": [],
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "T005",
+      "channel": "Backend",
+      "topic": "Backend",
+      "created_at": "2026-01-31T13:00:00+09:00",
+      "messages": [
+        {
+          "id": "msg_011",
+          "timestamp": "2026-01-31T13:00:00+09:00",
+          "user": "U003",
+          "text": "Pythonでpandasを使っているのですが、大きなCSVファイルを読み込むとメモリ不足エラーが出ます。@U002 さん、対策ありますか？",
+          "thread_id": "T005",
+          "mentions": ["U002"],
+          "reactions": []
+        },
+        {
+          "id": "msg_012",
+          "timestamp": "2026-01-31T13:05:00+09:00",
+          "user": "U002",
+          "text": "確認しますね",
+          "thread_id": "T005",
+          "mentions": [],
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "T006",
+      "channel": "Frontend",
+      "topic": "Frontend",
+      "created_at": "2026-01-31T14:00:00+09:00",
+      "messages": [
+        {
+          "id": "msg_013",
+          "timestamp": "2026-01-31T14:00:00+09:00",
+          "user": "U001",
+          "text": "TypeScriptの型エラーが解消できません。any使っていいですか？",
+          "thread_id": "T006",
+          "mentions": ["U004"],
+          "reactions": []
+        },
+        {
+          "id": "msg_014",
+          "timestamp": "2026-01-31T14:10:00+09:00",
+          "user": "U004",
+          "text": "anyは避けた方がいいです。unknown型を使って型ガードを書くのがおすすめです。",
+          "thread_id": "T006",
+          "mentions": [],
+          "reactions": []
+        },
+        {
+          "id": "msg_015",
+          "timestamp": "2026-01-31T14:30:00+09:00",
+          "user": "U001",
+          "text": "なるほど！やってみます！",
+          "thread_id": "T006",
+          "mentions": [],
+          "reactions": []
+        }
+      ]
+    }
+  ],
+  "members": [
+    {"id": "U001", "name": "田中太郎", "display_name": "tanaka", "email": "tanaka@example.com"},
+    {"id": "U002", "name": "鈴木花子", "display_name": "suzuki", "email": "suzuki@example.com"},
+    {"id": "U003", "name": "山田三郎", "display_name": "yamada", "email": "yamada@example.com"},
+    {"id": "U004", "name": "高橋四郎", "display_name": "takahashi", "email": "takahashi@example.com"},
+    {"id": "U005", "name": "伊藤五郎", "display_name": "ito", "email": "ito@example.com"},
+    {"id": "U006", "name": "佐藤六郎", "display_name": "sato", "email": "sato@example.com"}
+  ]
+}
